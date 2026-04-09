@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    openai:
+      api-key: sk-ef6d83d4b25d4b06add947b126beab45
+      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: deepseek-chat
